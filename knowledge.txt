@@ -1,0 +1,15 @@
+
+Python is a high-level programming language.
+
+Python was created by Guido van Rossum.
+
+Python was first released in 1991.
+
+Python is used in Artificial Intelligence,
+Machine Learning, Web Development and Data Science.
+
+Java is an object-oriented programming language.
+
+Java was developed by James Gosling.
+
+Java is widely used in enterprise applications.
